@@ -4,12 +4,12 @@
 Nihan Nur AYDIN, İlayda Selin TÜRK, Merve KARAKAYA  
 
 ## Table of Contents:
-[Vision Statement](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#vision-statement)\n
-[Feature List](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#feature-list)
-[Domain Analysis](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#domain-analysis)
-[UML Use Case Diagram](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#uML-use-case-diagram)
-[UI Sketches](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#uI-sketches)
-[Key Use Cases](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#key-use-cases)
+[Vision Statement](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#vision-statement)<br/>
+[Feature List](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#feature-list)<br/>
+[Domain Analysis](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#domain-analysis)<br/>
+[UML Use Case Diagram](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#uML-use-case-diagram)<br/>
+[UI Sketches](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#uI-sketches)<br/>
+[Key Use Cases](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#key-use-cases)<br/>
 
 ## Vision Statement:
 
