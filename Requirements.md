@@ -4,12 +4,12 @@
 Nihan Nur AYDIN, İlayda Selin TÜRK, Merve KARAKAYA  
 
 ## Table of Contents:
-●[Vision Statement](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#vision-statement)<br/>
-●[Feature List](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#feature-list)<br/>
-●[Domain Analysis](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#domain-analysis)<br/>
-●[UML Use Case Diagram](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#uML-use-case-diagram)<br/>
-●[UI Sketches](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#uI-sketches)<br/>
-●[Key Use Cases](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#key-use-cases)<br/>
+[●Vision Statement](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#vision-statement)<br/>
+[●Feature List](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#feature-list)<br/>
+[●Domain Analysis](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#domain-analysis)<br/>
+[●UML Use Case Diagram](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#uML-use-case-diagram)<br/>
+[●UI Sketches](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#uI-sketches)<br/>
+[●Key Use Cases](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#key-use-cases)<br/>
 
 ## Vision Statement:
 
@@ -59,18 +59,15 @@ only dormitory occupants in the system.
 We will do a web application. We will develop this application with c # and we will extract the data using MS SQL.
 We will develop our application using entity framework.
 
-###Backend:
+### Backend:
+    ●C#
 
-●C#
+### Frontend:
+    ●Javascript
+    ●HTML
 
-###Frontend:
-
-●Javascript
-●HTML
-
-###Database:
-
-●MS SQL
+### Database:
+    ●MS SQL
 
 
 
