@@ -34,25 +34,25 @@ When designing this application, we are focused on students who stay in dormitor
 ## Key Use Cases
 
 ### Student :
-● Student has to be logged in to the system. Administration is responsible for the accounts. They give the student his/her password and ID number.
-● The student will specify his/her need and make a choice among actions.
-● Student is able to look at the marketplace for the things that can be traded.
-● Student can borrow or lend something from other students with some rules:
-○ There will be a certain time for a change or specified things to change and safety of the thing that will be changed is very important and the main subject of evaluations.
-○ After this change user is able to give an evaluation of this change’s quality.
-○ Administration will be able to see the reputations of students. The reputation is automatically updated.
-○ Evaluations are going to be effective in future trades that user is going to do.
+● Student has to be logged in to the system. Administration is responsible for the accounts. They give the student his/her password and ID number.<br/>
+● The student will specify his/her need and make a choice among actions.<br/>
+● Student is able to look at the marketplace for the things that can be traded.<br/>
+● Student can borrow or lend something from other students with some rules.<br/>
+○ There will be a certain time for a change or specified things to change and safety of the thing that will be changed is very important and the main subject of evaluations.<br/>
+○ After this change user is able to give an evaluation of this change’s quality.<br/>
+○ Administration will be able to see the reputations of students. The reputation is automatically updated.<br/>
+○ Evaluations are going to be effective in future trades that user is going to do.<br/>
 ○ Students who have more than limit of bad reputation are going to be banned.
 
 ### Dorm administration :
-● The dorm administration takes care of the student's reports.
-● Admins can ask some security questions to students while logging in. ## ## There must be
+● The dorm administration takes care of the student's reports.<br/>
+● Admins can ask some security questions to students while logging in. There must be
 only dormitory occupants in the system.
 
 ### Central Management Administration :
-● Central Management Administration is able to create a Dorm Administrator’s account.
-● Central Management Administration is able to update a Dorm Administrator’s account.
-● Central Management Administration is able to delete a Dorm Administrator’s account.
+● Central Management Administration is able to create a Dorm Administrator’s account.<br/>
+● Central Management Administration is able to update a Dorm Administrator’s account.<br/>
+● Central Management Administration is able to delete a Dorm Administrator’s account.<br/>
 
 
 
