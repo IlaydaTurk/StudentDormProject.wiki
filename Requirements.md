@@ -1,6 +1,5 @@
-
 <br/>
-# **Dormitory Student Exchange System**
+# Dormitory Student Exchange System
 
 ##  Team Members:
 Nihan Nur AYDIN, İlayda Selin TÜRK, Merve KARAKAYA  
