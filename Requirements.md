@@ -4,12 +4,12 @@
 Nihan Nur AYDIN, İlayda Selin TÜRK, Merve KARAKAYA  
 
 ## Table of Contents:
-[Vision Statement](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#vision-statement)<br/>
-[Feature List](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#feature-list)<br/>
-[Domain Analysis](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#domain-analysis)<br/>
-[UML Use Case Diagram](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#uML-use-case-diagram)<br/>
-[UI Sketches](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#uI-sketches)<br/>
-[Key Use Cases](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#key-use-cases)<br/>
+[●Vision Statement](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#vision-statement)<br/>
+[●Feature List](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#feature-list)<br/>
+[●Domain Analysis](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#domain-analysis)<br/>
+[●UML Use Case Diagram](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#uML-use-case-diagram)<br/>
+[●UI Sketches](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#uI-sketches)<br/>
+[●Key Use Cases](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#key-use-cases)<br/>
 
 ## Vision Statement:
 
@@ -38,11 +38,11 @@ When designing this application, we are focused on students who stay in dormitor
 ● The student will specify his/her need and make a choice among actions.<br/>
 ● Student is able to look at the marketplace for the things that can be traded.<br/>
 ● Student can borrow or lend something from other students with some rules.<br/>
-○ There will be a certain time for a change or specified things to change and safety of the thing that will be changed is very important and the main subject of evaluations.<br/>
-○ After this change user is able to give an evaluation of this change’s quality.<br/>
-○ Administration will be able to see the reputations of students. The reputation is automatically updated.<br/>
-○ Evaluations are going to be effective in future trades that user is going to do.<br/>
-○ Students who have more than limit of bad reputation are going to be banned.
+● There will be a certain time for a change or specified things to change and safety of the thing that will be changed is very important and the main subject of evaluations.<br/>
+● After this change user is able to give an evaluation of this change’s quality.<br/>
+● Administration will be able to see the reputations of students. The reputation is automatically updated.<br/>
+● Evaluations are going to be effective in future trades that user is going to do.<br/>
+● Students who have more than limit of bad reputation are going to be banned.
 
 ### Dorm administration :
 ● The dorm administration takes care of the student's reports.<br/>
