@@ -4,12 +4,12 @@
 Nihan Nur AYDIN, İlayda Selin TÜRK, Merve KARAKAYA  
 
 ## Table of Contents:
-[●Vision Statement](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#vision-statement)<br/>
-[●Feature List](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#feature-list)<br/>
-[●Domain Analysis](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#domain-analysis)<br/>
-[●UML Use Case Diagram](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#uML-use-case-diagram)<br/>
-[●UI Sketches](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#uI-sketches)<br/>
-[●Key Use Cases](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#key-use-cases)<br/>
+●[Vision Statement](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#vision-statement)<br/>
+●[Feature List](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#feature-list)<br/>
+●[Domain Analysis](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#domain-analysis)<br/>
+●[UML Use Case Diagram](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#uML-use-case-diagram)<br/>
+●[UI Sketches](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#uI-sketches)<br/>
+●[Key Use Cases](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#key-use-cases)<br/>
 
 ## Vision Statement:
 
@@ -30,8 +30,7 @@ When designing this application, we are focused on students who stay in dormitor
 ![Uml Use Case Diagram](https://user-images.githubusercontent.com/34936563/54456821-d2335700-4770-11e9-9a63-6f4ad504f175.png)
 
 ## UI Sketches
-![alt text](https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Logo Title Text 1")
-
+![UI_SKETCH](https://user-images.githubusercontent.com/34936563/54456957-29392c00-4771-11e9-91d7-6cdc41a1f253.jpg)
 ## Key Use Cases
 
 ### Student :
@@ -54,6 +53,25 @@ only dormitory occupants in the system.
 ● Central Management Administration is able to create a Dorm Administrator’s account.<br/>
 ● Central Management Administration is able to update a Dorm Administrator’s account.<br/>
 ● Central Management Administration is able to delete a Dorm Administrator’s account.<br/>
+
+## Architecture:
+
+We will do a web application. We will develop this application with c # and we will extract the data using MS SQL.
+We will develop our application using entity framework.
+
+###Backend:
+
+●C#
+
+###Frontend:
+
+●Javascript
+●HTML
+
+###Database:
+
+●MS SQL
+
 
 
 
