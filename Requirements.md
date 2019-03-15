@@ -4,7 +4,7 @@
 Nihan Nur AYDIN, İlayda Selin TÜRK, Merve KARAKAYA  
 
 ## Table of Contents:
-[Vision Statement](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements/Vision Statement)
+[Vision Statement](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#vision-statement)
 ## Vision Statement:
 
 Dormitory Student Exchange System is a web application that helps students who are moved to dormitories. With this project, we want to eliminate the helplessness of the students who have just moved to the dormitories or the students who have been living there for some time. In the Dormitory Student Exchange System, students living in dormitories, especially if they come from outside of the country or from abroad, will be able to lend and borrow items from each other if they need goods(furniture, kitchen staff, electronics etc.). Thus, the presence of better-equipped students who would like to share their belongings with other people would be a solution to our problem. In this way, the students will be able to reach their needs quickly and easily, and they will not have to pay for it. As a result, our web application will meet the students who need and want to help each other and will be the solution to their problems. As a result, our web application will meet the students who need and want to help each other and will try to help them according to their chosen needs.
