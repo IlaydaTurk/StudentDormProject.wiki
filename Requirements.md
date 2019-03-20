@@ -70,7 +70,7 @@ We will develop our application using entity framework.
     ●Javascript
     ●HTML
 
-### Database :
+### Database:
     ●MS SQL
 
 
