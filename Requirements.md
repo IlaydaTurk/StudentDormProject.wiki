@@ -12,8 +12,8 @@ Nihan Nur AYDIN, İlayda Selin TÜRK, Merve KARAKAYA
 [● UI Sketches](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#uI-sketches)<br/>
 [● Key Use Cases](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#key-use-cases)<br/>
 [      ○ Student](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#student-)<br/>
-<p>     [      ○ Dorm administration](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#dorm-administration-)</p><br/>
-<p>[      ○ Central Management Administration](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#central-management-administration-)</p><br/>
+    [    <p>   ○ Dorm administration](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#dorm-administration-)</p><br/>
+[    <p>  ○ Central Management Administration](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#central-management-administration-)</p><br/>
 [● Architecture](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#architecture)
 ## Vision Statement:
 
