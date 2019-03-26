@@ -5,17 +5,17 @@
 Nihan Nur AYDIN, İlayda Selin TÜRK, Merve KARAKAYA  
 
 ## Table of Contents:
-[● Vision Statement](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#vision-statement)<br/>
-[● Feature List](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#feature-list)<br/>
-[● Domain Analysis](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#domain-analysis)<br/>
-[● UML Use Case Diagram](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#uML-use-case-diagram)<br/>
-[● UI Sketches](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#uI-sketches)<br/>
-[● Key Use Cases](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#key-use-cases)<br/>
-[ &nbsp;&nbsp;&nbsp;    ○ Student](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#student-)<br/>
-[ &nbsp;&nbsp;&nbsp;   ○ Dorm administration](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#dorm-administration-)<br/>
-[ &nbsp;&nbsp;&nbsp;    ○ Central Management Administration](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#central-management-administration-)<br/>
+[● Vision Statement](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Design#vision-statement)<br/>
+[● Feature List](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Design#feature-list)<br/>
+[● Domain Analysis](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Design#domain-analysis)<br/>
+[● UML Use Case Diagram](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Design#uML-use-case-diagram)<br/>
+[● UI Sketches](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Design#uI-sketches)<br/>
+[● Key Use Cases](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Design#key-use-cases)<br/>
+[ &nbsp;&nbsp;&nbsp;    ○ Student](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Design#student-)<br/>
+[ &nbsp;&nbsp;&nbsp;   ○ Dorm administration](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Design#dorm-administration-)<br/>
+[ &nbsp;&nbsp;&nbsp;    ○ Central Management Administration](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Design#central-management-administration-)<br/>
 [● UML Class Design](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Design#uml-class-diagram)<br/>
-[● Architecture](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#architecture)
+[● Architecture](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Design#architecture)
 ## Vision Statement:
 
 Dormitory Student Exchange System is a web application that helps students who are moved to dormitories. With this project, we want to eliminate the helplessness of the students who have just moved to the dormitories or the students who have been living there for some time. In the Dormitory Student Exchange System, students living in dormitories, especially if they come from outside of the country or from abroad, will be able to lend and borrow items from each other if they need goods(furniture, kitchen staff, electronics etc.). Thus, the presence of better-equipped students who would like to share their belongings with other people would be a solution to our problem. In this way, the students will be able to reach their needs quickly and easily, and they will not have to pay for it. As a result, our web application will meet the students who need and want to help each other and will be the solution to their problems. As a result, our web application will meet the students who need and want to help each other and will try to help them according to their chosen needs.
