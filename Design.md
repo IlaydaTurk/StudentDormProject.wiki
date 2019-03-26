@@ -14,7 +14,7 @@ Nihan Nur AYDIN, İlayda Selin TÜRK, Merve KARAKAYA
 [ &nbsp;&nbsp;&nbsp;    ○ Student](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#student-)<br/>
 [ &nbsp;&nbsp;&nbsp;   ○ Dorm administration](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#dorm-administration-)<br/>
 [ &nbsp;&nbsp;&nbsp;    ○ Central Management Administration](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#central-management-administration-)<br/>
-[● UML Class Design](https://github.com/IlaydaTurk/ceng396-software-engineering/issues/4)<br/>
+[● UML Class Design](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#uml-class-design-)<br/>
 [● Architecture](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#architecture)
 ## Vision Statement:
 
