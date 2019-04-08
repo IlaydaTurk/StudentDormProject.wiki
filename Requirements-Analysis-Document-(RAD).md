@@ -109,11 +109,11 @@ There is a web page in our current system. This web page is designed for student
 
 ### a.Scenarios
 
-![Scenarios](https://user-images.githubusercontent.com/39214084/55751677-f243f680-5a4e-11e9-938a-2c58925aa9f5.png)
+![Scenarios]https://user-images.githubusercontent.com/39214084/55751491-734ebe00-5a4e-11e9-8329-df31bebee185.png)
 
 ### b.Use Case Model
 
-![Use case model-1](https://user-images.githubusercontent.com/39214084/55751491-734ebe00-5a4e-11e9-8329-df31bebee185.png)
+![Use case model-1](https://user-images.githubusercontent.com/39214084/55751677-f243f680-5a4e-11e9-938a-2c58925aa9f5.png)
 
 ![Use case model-2](https://user-images.githubusercontent.com/39214084/55751820-47800800-5a4f-11e9-9840-4105ba696c9a.png)
 
