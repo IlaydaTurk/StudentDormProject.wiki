@@ -109,7 +109,31 @@ There is a web page in our current system. This web page is designed for student
 
 ### a.Scenarios
 
-![Scenarios](https://user-images.githubusercontent.com/39214084/55751491-734ebe00-5a4e-11e9-8329-df31bebee185.png)
+![Scenarios](https://user-images.githubusercontent.com/39214084/55751677-f243f680-5a4e-11e9-938a-2c58925aa9f5.png)
 
 ### b.Use Case Model
+
+![Use case model-1](https://user-images.githubusercontent.com/39214084/55751491-734ebe00-5a4e-11e9-8329-df31bebee185.png)
+
+![Use case model-2](https://user-images.githubusercontent.com/39214084/55751820-47800800-5a4f-11e9-9840-4105ba696c9a.png)
+
+![Use case model-3](https://user-images.githubusercontent.com/39214084/55751950-87df8600-5a4f-11e9-8fca-26bb00cf0cf7.png)
+
+![Use case model-4](https://user-images.githubusercontent.com/39214084/55751966-94fc7500-5a4f-11e9-81fe-8344d12431ce.png)
+
+![Use case model-5](https://user-images.githubusercontent.com/39214084/55751984-a34a9100-5a4f-11e9-8d45-583b76aba481.png)
+
+![Use case model-6](https://user-images.githubusercontent.com/39214084/55752023-b4939d80-5a4f-11e9-8c71-aa47e6d32597.png)
+
+![Use case model-7](https://user-images.githubusercontent.com/39214084/55752073-d1c86c00-5a4f-11e9-896a-cfe0592d58f0.png)
+
+![Use case-8](https://user-images.githubusercontent.com/39214084/55752111-e6a4ff80-5a4f-11e9-8969-367df2be6941.png)
+
+![Use case-9](https://user-images.githubusercontent.com/39214084/55752137-f3c1ee80-5a4f-11e9-846f-e9aacd02752c.png)
+
+
+
+
+
+
 
