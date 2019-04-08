@@ -157,7 +157,7 @@ We used “coupling” for our subsystems. Our subsystems are strongly coupled, 
 
 ### e. User interface—navigational paths and screen mock-ups
 
-###Project of the interface
+### Project of the interface
 
 ![Interface-1](https://user-images.githubusercontent.com/39214084/55752358-6fbc3680-5a50-11e9-92f6-709d00ad2607.png)
 
