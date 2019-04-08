@@ -32,3 +32,76 @@ Add a dorm:  Adding a new dorm to the system.
 ###  v.          References
 
 ### vi.          Overview
+
+## 2.Current system
+
+There is no new system, but current state of affairs for our project is as follows:
+There is a web page in our current system. This web page is designed for students staying in a dormitory. This web page is like a platform to meet with students who want to lend their belongings to students who are staying in dormitories when they need items. Students who want to give items, can enter the system and publish the items. Students who are in need of goods can access the system and firstly they can browse the market. Then they can borrow.In fact, they do not have any difficulty in making this choice by making a selection of feedback. Another current situation is the management of this system.Responsible for student accounts and operations is that Dorm Administration.Also, the person responsible for  Dorm Administration is Central Management Administration.
+
+
+## 3.Proposed system
+
+### i.Overview
+
+ In this section we will explain our system in terms of function.
+
+### ii.Functional requirements
+
+ Student has to be logged in to system.
+ Student has able to look at the marketplace for the things that can be traded.
+ Student can borrow or lend something from other students with some rules.
+ After change user is able to give an evaluation of this change’s quality.
+ Administration will be able to see the reputations of students. The reputation is automatically updated.
+ Students who have more than limit of bad reputation are going to be banned.
+ Central Management Administration is able to create a Dorm Administrator’s account.
+ Central Management Administration is able to update a Dorm Administrator’s account.
+ Central Management Administration is able to delete a Dorm Administrator’s account.
+ The dorm administration can see student's situation for item and education.
+
+
+
+### iii.Non functional requirements
+
+### a.Usability
+
+ Students must be registered in the system.
+ They should only be able to access the system to use the system.
+ Dormitory information must be registered in the system and the student should not make any changes.
+ Through voting, the students will be able to evaluate more easily to get things.
+ Students who violate any rights in the system, the dormitory management will be able to intervene.
+
+
+### b.Reliability
+
+ The codes in the project will be checked as the stages are completed. Any code can be easily intercepted in case of 
+ insertion and removal.
+ As the project is completed, the project will be tested manually and the code will be enhanced to improve functionality.
+
+
+### c.Performance
+
+ Students will be able to borrow items safely and easily.
+ Voting will be able to easily decide which items to borrow.
+
+
+### d.Supportability
+
+ Since it will be a web application, it will be easily accessible on the web without needing any environment (application download etc.).
+
+### e.Implementation
+
+ Project will be implemented in C#.
+ Project graphical user interfaces will be created using a JAVA GUI editor.
+
+### f.Interface
+
+ Student information and the dormitory information of the student will be registered in the system.
+
+
+### g.Packaging
+
+ The dormitory manager and students will have access to the system.
+ Since the system will be available on the web, no download will be required.
+
+### h.Legal
+
