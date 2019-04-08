@@ -161,17 +161,23 @@ We used “coupling” for our subsystems. Our subsystems are strongly coupled, 
 
 ![Interface-1](https://user-images.githubusercontent.com/39214084/55752358-6fbc3680-5a50-11e9-92f6-709d00ad2607.png)
 
+### Figure-1
+
 In figure 1, administrator open sample page after login the system. Administrator can
 able to add student, add dorm, delete student, delete admin or look reports from their
 opening page.
 
 ![Interface-2](https://user-images.githubusercontent.com/39214084/55752383-86fb2400-5a50-11e9-8cd9-870cb3b442e8.png)
 
+### Figure-2
+
 In figure 2, student sample borrowing interface is showing. After search the item from
 search page, student can see the information that can be entered from lender.
 Students can also see the user information from that page.
 
 ![Interface-3](https://user-images.githubusercontent.com/39214084/55752406-97130380-5a50-11e9-8d4b-6ed7087b132c.png)
+
+### Figure-3
 
 In figure 3, when students want to lend an item, they have to upload an image and
 enter some information about entered item.
