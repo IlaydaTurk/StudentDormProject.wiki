@@ -131,7 +131,7 @@ There is a web page in our current system. This web page is designed for student
 
 ![Use case-9](https://user-images.githubusercontent.com/39214084/55752137-f3c1ee80-5a4f-11e9-846f-e9aacd02752c.png)
 
-c.Object Model
+###c.Object Model
 
 ![Object Model](https://user-images.githubusercontent.com/39214084/55752198-18b66180-5a50-11e9-97b6-a1e9b6e1760b.png)
 
