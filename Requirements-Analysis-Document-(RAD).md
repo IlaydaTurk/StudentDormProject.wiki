@@ -135,16 +135,16 @@ There is a web page in our current system. This web page is designed for student
 
 ![Object Model](https://user-images.githubusercontent.com/39214084/55752198-18b66180-5a50-11e9-97b6-a1e9b6e1760b.png)
 
-● ​Dorm Admin. - Dorm: ​It is a 1-1 relation because one dorm administrator can only be assigned to a single dorm, and viceversa. No multiple administrators. 
-● ​Dorm - Student​: It is a 1 to many relationship because a student can only be assigned to one dorm, but a dorm obviously contains a lot of students 
-● ​Student - Report: 
-○ Reporter:​ 1-many because a student can file many reports, but these reports will be filed only by one student. 
-○ Reported: ​1-1 because you only can report one student at a time. 
-● ​Transaction - Report:​ 1-1 because a transaction can only have one report and a report can only be about one transaction. 
-● ​Student - Transaction: ​1 to many because a student can take part in many transactions, but a transaction can only be carried out by one student. 
-● ​Student - Item:​ 1 to many because a student can own many items, which on the other side, con only have one owner. 
-● ​Item - Transaction:​ 1 to many because each transaction will only ocur with one item but an item can have many transactions associated 
-● ​Feedback - Transaction​: 1-1 because you can only give feedback once for a single transaction. 
+● ​Dorm Admin. - Dorm: ​It is a 1-1 relation because one dorm administrator can only be assigned to a single dorm, and viceversa. No multiple administrators.<br/>
+● ​Dorm - Student​: It is a 1 to many relationship because a student can only be assigned to one dorm, but a dorm obviously contains a lot of students.<br/>
+● ​Student - Report:<br/> 
+○ Reporter:​ 1-many because a student can file many reports, but these reports will be filed only by one student.<br/> 
+○ Reported: ​1-1 because you only can report one student at a time.<br/> 
+● ​Transaction - Report:​ 1-1 because a transaction can only have one report and a report can only be about one transaction.<br/> 
+● ​Student - Transaction: ​1 to many because a student can take part in many transactions, but a transaction can only be carried out by one student.<br/> 
+● ​Student - Item:​ 1 to many because a student can own many items, which on the other side, con only have one owner.<br/> 
+● ​Item - Transaction:​ 1 to many because each transaction will only ocur with one item but an item can have many transactions associated.<br/> 
+● ​Feedback - Transaction​: 1-1 because you can only give feedback once for a single transaction.<br/> 
 
 ### d.Dynamic Model
  Our models for systems architecture are based on UML. We used user password and ID informations. 
