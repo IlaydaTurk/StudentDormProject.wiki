@@ -138,8 +138,8 @@ There is a web page in our current system. This web page is designed for student
 ● ​Dorm Admin. - Dorm: ​It is a 1-1 relation because one dorm administrator can only be assigned to a single dorm, and viceversa. No multiple administrators.<br/>
 ● ​Dorm - Student​: It is a 1 to many relationship because a student can only be assigned to one dorm, but a dorm obviously contains a lot of students.<br/>
 ● ​Student - Report:<br/> 
-○ Reporter:​ 1-many because a student can file many reports, but these reports will be filed only by one student.<br/> 
-○ Reported: ​1-1 because you only can report one student at a time.<br/> 
+&nbsp;&nbsp;&nbsp;○ Reporter:​ 1-many because a student can file many reports, but these reports will be filed only by one student.<br/> 
+&nbsp;&nbsp;&nbsp;○ Reported: ​1-1 because you only can report one student at a time.<br/> 
 ● ​Transaction - Report:​ 1-1 because a transaction can only have one report and a report can only be about one transaction.<br/> 
 ● ​Student - Transaction: ​1 to many because a student can take part in many transactions, but a transaction can only be carried out by one student.<br/> 
 ● ​Student - Item:​ 1 to many because a student can own many items, which on the other side, con only have one owner.<br/> 
