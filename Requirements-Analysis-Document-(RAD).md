@@ -109,7 +109,7 @@ There is a web page in our current system. This web page is designed for student
 
 ### a.Scenarios
 
-![Scenarios]https://user-images.githubusercontent.com/39214084/55751491-734ebe00-5a4e-11e9-8329-df31bebee185.png)
+![Scenarios](https://user-images.githubusercontent.com/39214084/55751491-734ebe00-5a4e-11e9-8329-df31bebee185.png)
 
 ### b.Use Case Model
 
@@ -147,11 +147,11 @@ There is a web page in our current system. This web page is designed for student
 ● ​Feedback - Transaction​: 1-1 because you can only give feedback once for a single transaction. 
 
 ### d.Dynamic Model
-Our models for systems architecture are based on UML. We used user password and ID informations. 
+ Our models for systems architecture are based on UML. We used user password and ID informations. 
 
 ![Dynamic Model-1](https://user-images.githubusercontent.com/39214084/55752285-43a0b580-5a50-11e9-8cb1-c91b8964c0c4.png)
 
-We used “coupling” for our subsystems. Our subsystems are strongly coupled, it’s hard to modify one without modifying the other.
+ We used “coupling” for our subsystems. Our subsystems are strongly coupled, it’s hard to modify one without modifying the other.
 
 ![Dynamic Model-2](https://user-images.githubusercontent.com/39214084/55752324-5915df80-5a50-11e9-982c-862e46ee4eb8.png)
 
@@ -163,7 +163,7 @@ We used “coupling” for our subsystems. Our subsystems are strongly coupled, 
 
 ### Figure-1
 
-In figure 1, administrator open sample page after login the system. Administrator can
+ In figure 1, administrator open sample page after login the system. Administrator can
 able to add student, add dorm, delete student, delete admin or look reports from their
 opening page.
 
