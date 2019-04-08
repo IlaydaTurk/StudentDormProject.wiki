@@ -41,11 +41,11 @@ There is a web page in our current system. This web page is designed for student
 
 ## 3.Proposed system
 
-### i.Overview
+##  i.Overview
 
  In this section we will explain our system in terms of function.
 
-### ii.Functional requirements
+## ii.Functional requirements
 
  Student has to be logged in to system.
  Student has able to look at the marketplace for the things that can be traded.
@@ -60,7 +60,7 @@ There is a web page in our current system. This web page is designed for student
 
 
 
-### iii.Non functional requirements
+##  iii.Non functional requirements
 
 ### a.Usability
 
@@ -105,3 +105,6 @@ There is a web page in our current system. This web page is designed for student
 
 ### h.Legal
 
+## iv.System models
+
+### a.Scenarios
