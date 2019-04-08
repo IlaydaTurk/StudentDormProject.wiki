@@ -131,7 +131,7 @@ There is a web page in our current system. This web page is designed for student
 
 ![Use case-9](https://user-images.githubusercontent.com/39214084/55752137-f3c1ee80-5a4f-11e9-846f-e9aacd02752c.png)
 
-###c.Object Model
+### c.Object Model
 
 ![Object Model](https://user-images.githubusercontent.com/39214084/55752198-18b66180-5a50-11e9-97b6-a1e9b6e1760b.png)
 
@@ -146,7 +146,7 @@ There is a web page in our current system. This web page is designed for student
 ● ​Item - Transaction:​ 1 to many because each transaction will only ocur with one item but an item can have many transactions associated 
 ● ​Feedback - Transaction​: 1-1 because you can only give feedback once for a single transaction. 
 
-###d.Dynamic Model
+### d.Dynamic Model
 Our models for systems architecture are based on UML. We used user password and ID informations. 
 
 ![Dynamic Model-1](https://user-images.githubusercontent.com/39214084/55752285-43a0b580-5a50-11e9-8cb1-c91b8964c0c4.png)
