@@ -146,8 +146,33 @@ There is a web page in our current system. This web page is designed for student
 ● ​Item - Transaction:​ 1 to many because each transaction will only ocur with one item but an item can have many transactions associated 
 ● ​Feedback - Transaction​: 1-1 because you can only give feedback once for a single transaction. 
 
+###d.Dynamic Model
+Our models for systems architecture are based on UML. We used user password and ID informations. 
 
+![Dynamic Model-1](https://user-images.githubusercontent.com/39214084/55752285-43a0b580-5a50-11e9-8cb1-c91b8964c0c4.png)
 
+We used “coupling” for our subsystems. Our subsystems are strongly coupled, it’s hard to modify one without modifying the other.
 
+![Dynamic Model-2](https://user-images.githubusercontent.com/39214084/55752324-5915df80-5a50-11e9-982c-862e46ee4eb8.png)
 
+### e. User interface—navigational paths and screen mock-ups
+
+###Project of the interface
+
+![Interface-1](https://user-images.githubusercontent.com/39214084/55752358-6fbc3680-5a50-11e9-92f6-709d00ad2607.png)
+
+In figure 1, administrator open sample page after login the system. Administrator can
+able to add student, add dorm, delete student, delete admin or look reports from their
+opening page.
+
+![Interface-2](https://user-images.githubusercontent.com/39214084/55752383-86fb2400-5a50-11e9-8cd9-870cb3b442e8.png)
+
+In figure 2, student sample borrowing interface is showing. After search the item from
+search page, student can see the information that can be entered from lender.
+Students can also see the user information from that page.
+
+![Interface-3](https://user-images.githubusercontent.com/39214084/55752406-97130380-5a50-11e9-8d4b-6ed7087b132c.png)
+
+In figure 3, when students want to lend an item, they have to upload an image and
+enter some information about entered item.
 
