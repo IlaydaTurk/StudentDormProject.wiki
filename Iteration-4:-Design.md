@@ -27,17 +27,18 @@ This section describes project's software architecture and relationship between 
 
 ![SystemArchitecture](https://user-images.githubusercontent.com/34936563/56475981-67c0b580-6498-11e9-8b85-42413297e8e7.jpg)
 
-The subsystems resulting from the subsystem decomposition are:
-• Login Page
-provides the enterence to the system.
- •New Information
-provides change/update informations
-•User Authentication
-provides user account check.
-•User Table
-provides holding users's data.
-•Exchange Area
-provides borrow/lend items between students.
+The subsystems resulting from the subsystem decomposition are:<br/>
+• Login Page<br/>
+provides the enterence to the system.<br/>
+ •New Information<br/>
+provides change/update informations<br/>
+•User Authentication<br/>
+provides user account check.<br/>
+•User Table<br/>
+provides holding users's data.<br/>
+•Exchange Area<br/>
+provides borrow/lend items between students.<br/>
+
 ### iii.Hardware/software mapping
 
 Web  Based  Dorm Exchange System enables  to  hold dorms, students and students's items  information with datasets. And  provide operation between these datasets . Since Dorm Exchange System runs on top of the Internet, it uses World Wide  Web  technology. And it uses mysql to create database.  To  develop a Dorm Exchange System a  browser on  the client  side, secured web  server that  interacts with  the browser and the data will be integrated.  
