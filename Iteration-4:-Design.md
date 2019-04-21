@@ -3,7 +3,7 @@
 
 ### ii.Design goals
 
-The aim of our design is to give the residents a safe space where to exchange their utensils and to create a feedback system to enforce the reliability of these interchanges
+The aim of our design is to give the residents a safe space where to exchange their utensils and to create a feedback system to enforce the reliability of these interchanges.
 
 ### iii.Definitions, acronyms, and abbreviations
 ### iv.References
