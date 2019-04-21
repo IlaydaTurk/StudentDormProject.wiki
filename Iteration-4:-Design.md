@@ -21,6 +21,9 @@ This is the example of a UML deployment diagram for this architecture:
 ### i.Overview
 ### ii.Subsystem decomposition
 ### iii.Hardware/software mapping
+
+Web  Based  Dorm Exchange System enables  to  hold dorms, students and students's items  information with datasets. And  provide operation between these datasets. Since Dorm Exchange System runs on top of the Internet, it uses World Wide  Web  technology.  To  develop a Dorm Exchange System a  browser on  the client  side, secured web  server that  interacts with  the browser and the data will be integrated. 
+
 ### iv.Persistent data management
 ### v.Access control and security
 ### vi.Global software control
