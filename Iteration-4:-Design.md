@@ -19,6 +19,9 @@ This is the example of a UML deployment diagram for this architecture:
 
 ### 3. Proposed software architecture
 ### i.Overview
+
+This section describes project's software architecture and relationship between the subsystems.
+
 ### ii.Subsystem decomposition
 ### iii.Hardware/software mapping
 
