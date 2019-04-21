@@ -24,6 +24,19 @@ This is the example of a UML deployment diagram for this architecture:
 This section describes project's software architecture and relationship between the subsystems.
 
 ### ii.Subsystem decomposition
+
+
+The subsystems resulting from the subsystem decomposition are:
+• Login Page
+provides the enterence to the system.
+ •New Information
+provides change/update informations
+•User Authentication
+provides user account check.
+•User Table
+provides holding users's data.
+•Exchange Area
+provides borrow/lend items between students.
 ### iii.Hardware/software mapping
 
 Web  Based  Dorm Exchange System enables  to  hold dorms, students and students's items  information with datasets. And  provide operation between these datasets . Since Dorm Exchange System runs on top of the Internet, it uses World Wide  Web  technology. And it uses mysql to create database.  To  develop a Dorm Exchange System a  browser on  the client  side, secured web  server that  interacts with  the browser and the data will be integrated.  
