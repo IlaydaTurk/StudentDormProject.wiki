@@ -9,6 +9,13 @@ The aim of our design is to give the residents a safe space where to exchange th
 ### iv.References
 ### v.Overview
 ### 2. Current software architecture
+
+We will do a web application in our project so we are planning to make our software architecture with client server architecture style because this architecture is divided into three components: Client, server and communication network. Client-Server is the processing model of information. The loop starts when the client sends a request to the server. The server is obliged to respond to the request from the client.That is, a very suitable architecture for a web application.For example, in our web system, we want to login to the system using web browser. In this case, the client sends our request to the server application. The server requests our knowledge by communicating with the database server to see if we are a member. The database processes in the server and sends the result to the server. If our information matches, we will be logged into the system.In our project,we will extract data using MS SQL.Also we will develop our application using the entity framework.
+
+This is the example of a UML deployment diagram for this architecture:
+
+
+
 ### 3. Proposed software architecture
 ### i.Overview
 ### ii.Subsystem decomposition
