@@ -49,4 +49,9 @@ Web  Based  Dorm Exchange System enables  to  hold dorms, students and students'
 ### vi.Global software control
 ### vii.Boundary conditions
 ### 4. Subsystem services
+
+We used “coupling” for our subsystems. Our subsystems are strongly coupled, it’s hard to modify one without modifying the other.
+
+![SubsytemArchitecture](https://user-images.githubusercontent.com/34936563/56475983-8757de00-6498-11e9-8326-83b081d5586d.jpg)
+
 ### Glossary
