@@ -1,4 +1,4 @@
-System Design Document (SDD)
+### i.          Purpose of the system
 Introduction
 Purpose of the system
 Design goals
