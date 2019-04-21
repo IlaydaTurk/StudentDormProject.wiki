@@ -25,6 +25,7 @@ This section describes project's software architecture and relationship between 
 
 ### ii.Subsystem decomposition
 
+![SystemArchitecture](https://user-images.githubusercontent.com/34936563/56475981-67c0b580-6498-11e9-8b85-42413297e8e7.jpg)
 
 The subsystems resulting from the subsystem decomposition are:
 • Login Page
