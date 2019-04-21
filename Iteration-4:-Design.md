@@ -23,7 +23,7 @@ This is the example of a UML deployment diagram for this architecture:
 ### iii.Hardware/software mapping
 
 Web  Based  Dorm Exchange System enables  to  hold dorms, students and students's items  information with datasets. And  provide operation between these datasets . Since Dorm Exchange System runs on top of the Internet, it uses World Wide  Web  technology. And it uses mysql to create database.  To  develop a Dorm Exchange System a  browser on  the client  side, secured web  server that  interacts with  the browser and the data will be integrated.  
-![Hardware-Software Mapping](https://github.com/IlaydaTurk/ceng396-software-engineering/issues/21)
+![Hardware-Software Mapping](https://user-images.githubusercontent.com/34936563/56475401-76a36a00-6490-11e9-9182-c3fe48668ebc.png)
 
 ### iv.Persistent data management
 ### v.Access control and security
