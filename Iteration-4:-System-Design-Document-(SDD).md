@@ -45,49 +45,49 @@ Web  Based  Dorm Exchange System enables  to  hold dorms, students and students'
 ![Hardware-Software Mapping](https://user-images.githubusercontent.com/34936563/56475401-76a36a00-6490-11e9-9182-c3fe48668ebc.png)
 
 ### iv.Persistent data management
-The database of our system will contain information specific to each actor, transaction (lending-borrowing an item) as well as to each item available. It will be as follows:
-1.	Central Management Administrator
-●	CMA’s full name
-●	Password
-●	ID number
-●	Email address
+The database of our system will contain information specific to each actor, transaction (lending-borrowing an item) as well as to each item available. It will be as follows:<br/>
+1.	Central Management Administrator<br/>
+●	CMA’s full name<br/>
+●	Password<br/>
+●	ID number<br/>
+●	Email address<br/>
 
-2.	Dorm Administrator
-●	DA’s full name
-●	Password
-●	ID number
-●	ID number of dormitory assigned
-●	Email address
+2.	Dorm Administrator<br/>
+●	DA’s full name<br/>
+●	Password<br/>
+●	ID number<br/>
+●	ID number of dormitory assigned<br/>
+●	Email address<br/>
 
-3.	Student
-●	Full name
-●	Password
-●	ID number
-●	ID number of dormitory assigned
-●	Room number
-●	Arrival date
-●	Departure date
-●	Mean feedback rate
-●	History of transactions
+3.	Student<br/>
+●	Full name<br/>
+●	Password<br/>
+●	ID number<br/>
+●	ID number of dormitory assigned<br/>
+●	Room number<br/>
+●	Arrival date<br/>
+●	Departure date<br/>
+●	Mean feedback rate<br/>
+●	History of transactions<br/>
 
-4.	Registered Transaction
-●	ID of lender
-●	ID of borrower
-●	ID of item
-●	Feedback rating
-●	Comment
-●	Date of Lending
-●	Agreed date of return
-●	Real date of return
+4.	Registered Transaction<br/>
+●	ID of lender<br/>
+●	ID of borrower<br/>
+●	ID of item<br/>
+●	Feedback rating<br/>
+●	Comment<br/>
+●	Date of Lending<br/>
+●	Agreed date of return<br/>
+●	Real date of return<br/>
 
-5.	Registered Item
-●	ID of item
-●	Photograph
-●	Name
-●	Description
-●	Number of times lended
-●	ID of lender
-●	Value ( 3 Categories: Expensive, Medium, Cheap )
+5.	Registered Item<br/>
+●	ID of item<br/>
+●	Photograph<br/>
+●	Name<br/>
+●	Description<br/>
+●	Number of times lended<br/>
+●	ID of lender<br/>
+●	Value ( 3 Categories: Expensive, Medium, Cheap )<br/>
 
 
 ### v.Access control and security
