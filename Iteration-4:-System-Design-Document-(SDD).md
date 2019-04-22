@@ -91,6 +91,10 @@ The database of our system will contain information specific to each actor, tran
 
 
 ### v.Access control and security
+
+
+
+
 ### vi.Global software control
 ### vii.Boundary conditions
 ### 4. Subsystem services
