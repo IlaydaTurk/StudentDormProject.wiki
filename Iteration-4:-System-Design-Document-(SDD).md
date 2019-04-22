@@ -92,6 +92,10 @@ The database of our system will contain information specific to each actor, tran
 
 ### v.Access control and security
 
+Due to the project, the Access Control and Security issue is considered a low-level issue for this project. Only a brief introduction will be given as followed:
+A secure access control mechanism that prevents unauthorised or even malicious users from using the network must be incorporated. The access control mechanisms must operate fully transparent to any correspondent node in the network. End users of the access network should, apart from the initial authentication at login time, not notice any changes when using the network (i.e., standard applications must be fully supported).
+Network security is a broad topic that can be addressed at the data link, or media, level (where packet snooping and encryption problems can occur), at the network, or protocol, layer (the point at which Internet Protocol (IP) packets and routing updates are controlled), and at the application layer (where, for example, host-level bugs become issues). As a result, IPv6 protocol stacks are required to include IPsec. IPsec allows authentication, encryption, and compression of IP traffic. Except for application-level protocols like SSL or SSH, all IP traffic between two nodes can be handled without adjusting any applications. The benefit of this is that all applications on a machine can benefit from encryption and authentication, and that policies can be set on a per-host (or even per-network) basis, not per application/service.
+Due to the limitation of the current working enviroment, the IPv6 will not be used in the project, rather in the future version.
 
 
 
