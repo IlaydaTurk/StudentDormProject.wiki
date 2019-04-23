@@ -127,7 +127,7 @@ Due to the limitation of the current working enviroment, the IPv6 will not be us
 ### vii.Boundary conditions
 One of the main proposals of Boundary Conditions is to descibe how the whole system can be started, what services have to be initializes first. Following figures show the system start. First of all, systems, dormitory management system and student system are interdependent, and there will be separate entrances to the two. The dormitory management staff will be able to see but not be able to intervene (eg deleting things, adding items). Students will not have access to other students' pages because they have their own registration pages.
 
-![SDD-boundary-condition-1](https://user-images.githubusercontent.com/39214084/56595409-41fdf280-65f7-11e9-9d29-10c29fb7b582.png)
+![SDD-boundary-condition-1](https://user-images.githubusercontent.com/39214084/56595409-41fdf280-65f7-11e9-9d29-10c29fb7b582.png)</br>
 
 ![SDD-boundary-condition-2](https://user-images.githubusercontent.com/39214084/56595526-78d40880-65f7-11e9-85f9-12a7267a49b5.png)
 
