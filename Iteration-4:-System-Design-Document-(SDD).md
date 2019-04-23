@@ -125,6 +125,8 @@ Due to the limitation of the current working enviroment, the IPv6 will not be us
  • Every single service uses internal methods to notify the other subsystems of its own status, its needs and abilities. </br>
 
 ### vii.Boundary conditions
+One of the main proposals of Boundary Conditions is to descibe how the whole system can be started, what services have to be initializes first. Following figures show the system start. First of all, systems, dormitory management system and student system are interdependent, and there will be separate entrances to the two. The dormitory management staff will be able to see but not be able to intervene (eg deleting things, adding items). Students will not have access to other students' pages because they have their own registration pages.
+
 
 
 ### 4. Subsystem services
