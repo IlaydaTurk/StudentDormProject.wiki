@@ -7,7 +7,7 @@ Nihan Nur AYDIN, İlayda Selin TÜRK, Merve KARAKAYA
 ## Table of Contents:
 [● Vision Statement](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Iteration-2:-Design#vision-statement)<br/>
 [● Feature List](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Iteration-2:-Design#feature-list)<br/>
-[● Domain Analysis](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Design#domain-analysishttps://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Iteration-2:-Design#domain-analysis)<br/>
+[● Domain Analysis](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Iteration-2:-Design#domain-analysis)<br/>
 [● UML Use Case Diagram](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Iteration-2:-Design#uml-use-case-diagram)<br/>
 [● UI Sketches](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Iteration-2:-Design#ui-sketches)<br/>
 [● Key Use Cases](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Iteration-2:-Design#key-use-cases)<br/>
