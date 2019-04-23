@@ -6,7 +6,7 @@ Nihan Nur AYDIN, İlayda Selin TÜRK, Merve KARAKAYA
 
 ## Table of Contents:
 [● Vision Statement](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Iteration-1:-Requirements#vision-statement)<br/>
-[● Feature List](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Requirements#feature-list)<br/>
+[● Feature List](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Iteration-1:-Requirements#feature-list)<br/>
 [● Domain Analysis](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Iteration-1:-Requirements#domain-analysis)<br/>
 [● UML Use Case Diagram](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Iteration-1:-Requirements#uml-use-case-diagram)<br/>
 [● UI Sketches](https://github.com/IlaydaTurk/ceng396-software-engineering/wiki/Iteration-1:-Requirements#ui-sketches)<br/>
