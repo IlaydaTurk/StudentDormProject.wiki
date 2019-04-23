@@ -27,7 +27,8 @@ Add a dorm:  Adding a new dorm to the system.
 
 We will do a web application in our project so we are planning to make our software architecture with client server architecture style because this architecture is divided into three components: Client, server and communication network. Client-Server is the processing model of information. The loop starts when the client sends a request to the server. The server is obliged to respond to the request from the client.That is, a very suitable architecture for a web application.For example, in our web system, we want to login to the system using web browser. In this case, the client sends our request to the server application. The server requests our knowledge by communicating with the database server to see if we are a member. The database processes in the server and sends the result to the server. If our information matches, we will be logged into the system.In our project,we will extract data using MySQL.Also we will develop our application using the entity framework.
 
-This is the example of a UML deployment diagram for this architecture: </br>
+This is the example of a UML deployment diagram for this architecture: 
+
 ![deployment-diagram](https://user-images.githubusercontent.com/48772940/56475571-ad7a7f80-6492-11e9-8a48-1b3f7af1890e.jpg)
 
 
@@ -111,9 +112,6 @@ Due to the project, the Access Control and Security issue is considered a low-le
 A secure access control mechanism that prevents unauthorised or even malicious users from using the network must be incorporated. The access control mechanisms must operate fully transparent to any correspondent node in the network. End users of the access network should, apart from the initial authentication at login time, not notice any changes when using the network 
 Network security is a broad topic that can be addressed at the data link, or media, level (where packet snooping and encryption problems can occur), at the network, or protocol, layer (the point at which Internet Protocol (IP) packets and routing updates are controlled), and at the application layer (where, for example, host-level bugs become issues). As a result, IPv6 protocol stacks are required to include IPsec. IPsec allows authentication, encryption, and compression of IP traffic. Except for application-level protocols like SSL or SSH, all IP traffic between two nodes can be handled without adjusting any applications. The benefit of this is that all applications on a machine can benefit from encryption and authentication, and that policies can be set on a per-host  basis, not per application/service.
 Due to the limitation of the current working environment, the IPv6 will not be used in the project.
-
-
-
 
 
 ### vi.Global software control
