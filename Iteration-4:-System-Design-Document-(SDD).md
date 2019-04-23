@@ -1,11 +1,26 @@
 ### 1. Introduction
 ### i.Purpose of the system
+The main purpose of the system is to provide solidarity among students staying in dormitories. This system eliminate the helplessness of the students who have just moved to the dormitories or the students who have been living there for some time. In the Dormitory Student Exchange System, students living in dormitories, especially if they come from outside of the country or from abroad, will be able to lend and borrow items from each other if they need goods(furniture, kitchen staff, electronics etc.). In this way, the students will be able to reach their needs quickly and easily, and they will not have to pay for it.
 
 ### ii.Design goals
 
 The aim of our design is to give the residents a safe space where to exchange their utensils and to create a feedback system to enforce the reliability of these interchanges.
 
 ### iii.Definitions, acronyms, and abbreviations
+Important terms and concepts are listed her
+ 
+System:  Any system is intercepted.
+Register:  Students should add to Dormitory Student Exchange System Database to borrow items or add items.
+Log in:  Students or dormitory administration to enter the system to perform the work.
+Publish item:  Students add items to their pages to lend their belongings to other students.
+Borrow item:  Students get the items they need from another student.
+Give feedback: Students are notified about each other and their items.
+Browse Marketplace: Students look for what they need in the system.
+Report Student: Notice students who use badly borrowed items or do not bring them back on time.
+Delete profile: Removal of the profiles of students or administrators who leave dorm.
+Add a dorm admin:  Assign a new administrator to the specified dorm in the system.
+Add a dorm:  Adding a new dorm to the system.
+
 ### iv.References
 ### v.Overview
 ### 2. Current software architecture
