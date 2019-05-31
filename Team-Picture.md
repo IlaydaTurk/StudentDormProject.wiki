@@ -1,1 +1,1 @@
-[Our team picture](https://user-images.githubusercontent.com/39214084/58721711-4085ce00-83de-11e9-8f7d-fac7e0efebc0.jpeg)<br/>
+(https://user-images.githubusercontent.com/39214084/58721711-4085ce00-83de-11e9-8f7d-fac7e0efebc0.jpeg)<br/>
